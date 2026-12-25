@@ -1,0 +1,215 @@
+# AGRO 896 Research Project- Step 1 Kelly Hunnicutt 
+
+## <u>PART 1</u> 
+
+_My research project involves four distinct questions to be answered:_ 
+
+- 1) How differently do plots/treatments rank when selected on rubber percentage vs. biomass? 
+
+- 2) Which selection strategy produces more total rubber yield when choosing top plots/treatments? 
+
+- 3) How sensitive are trait rankings to phenotyping error? 
+
+- 4) How much measurement error can be tolerated before selection becomes unreliable? 
+
+## **Question 1- Percent Rubber vs. Final Biomass (Day of Year 318)** 
+
+_Hypothesis_ : Selecting exclusively on rubber concentration versus DOY318 biomass will produce considerably different plot/treatment rankings due to the inverse relationship (biomass dilution effect) between rubber concentration and biomass.  Consequently, selecting on either trait alone will not capture every plot/treatment with the highest rubber yield. 
+
+## **Question 2- Maximizing Selection Response** 
+
+_Hypothesis_ : Selecting on DOY318 biomass will produce a greater gain (correlated response) in rubber yield than selecting on rubber concentration alone, but will result in a lower mean rubber concentration among selected plots/treatments. 
+
+## **Question 3- Ranking Sensitivity to Error** 
+
+_Hypothesis_ : As measurement error increases, plot and treatment rankings will shift further from the baseline rankings, with greater rank instability in whichever trait (rubber concentration or DOY318 biomass) has higher baseline variation. 
+
+## **Question 4- Error Tolerance Threshold** 
+
+_Hypothesis_ : Across increasing levels of measurement error, plot/treatment selection reliability (measured by rank agreement and top-selected retention) will drop sharply past a critical error threshold, marking the upper limit of tolerable measurement error for reliable selection. 
+
+## <u>PART 2</u> 
+
+Yes, the project is fully feasible with the selected guayule dataset (Bronson USDA trials, 2013). Although the dataset lacks genotype/accession identifiers, it provides replicated plot-level measurements across blocks and treatments for both target selection traits, allowing a two-way comparison ANOVA and testing how measurement error affects plot and treatment rankings. 
+
+To ensure a reasonable outcome, I will standardize and cross-check biomass units (kg vs. g) for data-entry consistency prior to analysis.  Selection response will be measured across 
+
+experimental plots and treatments, not as genetic heritability.  Added measurement error will be kept within realistic ranges for these traits. 
+
+# AGRO 896 Research Project- Step 2 Kelly Hunnicutt 
+
+## <u>PART 3</u> 
+
+## **Selection Strategies (Treatments) for Comparison:** 
+
+1. _Single trait selection 1_ - Selecting top plots or treatments strictly on rubber percentage extracted. 
+
+2. _Single trait selection 2_ - Selecting top plots or treatments strictly on DOY318 dry biomass weight. 
+
+3. _Added Measurement Error Levels_ - Testing baseline values alongside realistic step-up levels of added measurement error to see how rankings and top selections change. 
+
+## **Variables Evaluated** 
+
+- **Main traits:** Rubber concentration (%), DOY318 biomass (standardized to consistent units), and derived rubber yield (DOY318 biomass x rubber concentration). 
+
+- **Other dataset variables (for checks/context):** Experimental plot number, experimental treatment, repetition/block, DOY210 biomass (kg and g), DOY318 biomass (kg and g), plant height and width on DOY210 and DOY318, and resin percentage. 
+
+- **Comparison and Error Metrics:** Rankings of plots and treatments, rubber yield and average rubber concentration of top-selected plots/treatments, how closely rankings match original baseline rankings (e.g. Spearman correlation) and how many original top picks stay in the top group as measurement error increases. 
+
+## **Units of Observation** 
+
+- Each individual experimental plot where measurements are recorded, along with each experimental treatment when comparing the treatments across repetitions/blocks. 
+
+## **Design** 
+
+- **Field Data Design:** Two-way comparison ANOVA accounting for experimental treatment and repetition/block across plots. 
+
+- **Error Testing Design:** Repeated runs adding realistic levels of measurement error to the observed trait values, rechecking plot/treatment rankings and selection reliability. 
+
+## **Planned Summary Tables** 
+
+1. **Trait and ANOVA Summary** : Means, spread/variability, and two-way ANOVA results (treatment, block, residual error) for rubber concentration, DOY318 biomass and rubber yield. 
+
+2. **Single-Trait selection Comparison:** Side-by-side comparison of top ranked plots/treatments, resulting rubber yield, and average rubber concentration when selecting on concentration vs. biomass. 
+
+3. **Measurement Error and Threshold Results:** Rank agreement and top-selected retention across increasing levels of added measurement error for both traits, showing where reliability drops past a critical error threshold. 
+
+## **Outline of Analyses to Execute** 
+
+**1. Data Cleaning:** Check DOY210 and DOY318 biomass in kg vs. g for consistency and accuracy, verify plot/treatment/block labels, and calculate rubber yield. 
+
+**2. Two-way ANOVA:** Run two-way ANOVA (treatment and block/repetition) on rubber concentration, DOY318 biomass, and rubber yield to summarize treatment differences and baseline variation. 
+
+**3. Single-Trait Ranking and Yield/Concentration Comparison:** 
+
+   - **A)** Rank plots and treatments from highest to lowest by rubber concentration and DOY318 biomass, and calculate Spearman rank correlation to see how closely or differently the two rankings line up. 
+
+   - **B)** Check top-pick overlap (e.g. top 20-25% of plots or treatments) under each single-trait ranking to see which top rubber yield plots or treatments are picked by both selections or left out by one of them. 
+
+   - **C)** Compare the mean rubber yield and mean rubber concentration of the plots/treatments picked under DOY318 biomass selection vs. rubber concentration selection. 
+
+**4. Added Error and Threshold Check:** 
+
+   - A) Add realistic step-up levels of measurement error (e.g. 5%, 10%, 15%, etc. of baseline trait variation) across repeated runs to rubber concentration and DOY318 biomass. 
+
+   - B) At each error level, re-rank plots/treatments and calculate Spearman rank correlation against the original baseline rankings to see how much they shift, and which trait shifts more. 
+
+   - C) Calculate top-pick retention (i.e. the share of original top plots/treatments still selected at each error level) to identify the error level where selection becomes unreliable. 
+
+# AGRO 896 Research Project- Step 3 Kelly Hunnicutt 
+
+## <u>PARTS 4 & 5</u> 
+
+## **Trait variation and Two-Way ANOVA Summary** 
+
+Across the 12 experimental plots ( _Table 2, Descriptive Statistics_ ): 
+
+- Rubber concentration averaged 3.52% (ranging from 0.88%-5.2%) 
+
+- DOY318 biomass averaged 9,456 kg/ha (ranging from 5,382-15,280 kg/ha) 
+
+- Rubber yield averaged 333.49 kg/ha (ranging from 224.9-422.19 kg/ha) 
+
+A two-way ANOVA _(Table 5, Secondary ANOVA)_ accounting for nitrogen treatment and block/repetition showed no statistically significant main effects of treatment or block for: 
+
+- Rubber concentration (F-value 2.04, p-value 0.21) 
+
+- DOY 318 biomass (F-value 1.13, p-value 0.409) 
+
+- Rubber yield (F-value 1.33, p-value 0.35) 
+
+Aside from nitrogen treatment differences, most of the remaining variation came from plot-toplot differences rather than block differences (Rep Variance vs. Error Variance in _Table 1, Initial Sommr Output_ .)  With only n=12 plots (3 reps per treatment), analysis of treatment differences with F-tests is inherently limited.  However, the ranking and selection comparisons still reveal strong practical patterns among treatments and plots. 
+
+## **Question 1: Single-trait Ranking Alignment (Rubber Concentration vs. DOY318 Biomass)** 
+
+In support of Hypothesis 1, selecting on rubber concentration vs. DOY318 biomass produced markedly different rankings at both plot and treatment levels.  Across all 12 plots, Spearman’s rank correlation between rubber concentration (p=0.116) and DOY318 biomass (p=0.721) was weak and insignificant.  This demonstrated that high-biomass plots were rarely the highest rubber concentration plots. 
+
+At the treatment level ( _Table 3, Treatment Means and Single-Trait Rankings_ ), rankings inverted directly in line with the guayule biomass dilution effect.  Specifically, NR_2 (100 N) ranked first in rubber concentration (4.26%) and first in rubber yield (422.19 kg/ha), despite ranking third in DOY318 biomass (9,420.6 kg/ha).  Conversely, NR_3 (150 N) ranked second in DOY318 biomass (9,987.9 kg/ha), but ranked last (fourth) in both rubber concentration (2.31%) and rubber yield (224.9 kg/ha).  Furthermore, neither single-trait selection rule captured all top rubber yield plots.  Selecting the top three plots (top 25%) by rubber concentration missed high-biomass/moderate-concentration winners (e.g. Plot 9, which produced 524.1 kg/ha of rubber yield via 15,280 kg/ha biomass and 3.43% rubber concentration).  Selecting the top three plots by DOY318 biomass missed high-concentration/moderate-biomass winners (e.g. Plot 2 produced 407.2 kg/ha and 4.16% rubber concentration). 
+
+## **Question 2: Maximizing Rubber Yield Under Single-Trait Selection** 
+
+Hypothesis 2 predicted that selecting on DOY318 biomass would produce higher rubber yield than selecting on rubber concentration alone, at the cost of lower average rubber concentration.  The second half of the hypothesis held true, while the first half was rejected at the plot level. 
+
+- <u>Plot-level Selection (Top 25% / Top 3 plots):</u> Selecting the top 3 plots by rubber concentration achieved a slightly higher mean rubber yield (479.07 kg/ha) than selecting the top 3 plots by DOY18 biomass (471.04 kg/ha), while maintaining a substantially higher mean rubber concentration (4.52% vs. 3.49%).  Selecting on biomass alone was heavily affected by the inclusion of Plot 4 (NR_3, Rep 1), which had the third-highest biomass (12,324.8 kg/ha) but high rubber dilution (1.85% rubber concentration), yielding only 228.01 kg/ha of rubber. 
+
+- <u>Treatment-level Selection:</u> Selecting the top treatment by rubber concentration (NR_2, 422.19 kg/ha) and by DOY318 biomass (NR_1, 421.kg/ha) produced almost identical rubber yield, although NR_2 achieved that yield with a higher rubber concentration (4.26% vs. 3.84%) and lower harvested biomass to process. 
+
+Together, these findings confirm the previous consensus that relying solely on vegetative biomass in guayule risks selecting high-bulk, low-concentration plots diluted by excess vegetative growth. 
+
+## **Questions 3 & 4: Ranking Sensitivity to Measurement Error and Tolerance Thresholds** 
+
+In support of Hypothesis 3, adding simulated measurement error progressively reduced Spearman rank correlation (p) and top-three plot retention relative to the baseline rankings for both traits, with rubber concentration exhibiting consistently greater rank instability than DOY318 ( _Table 4, Plot Level Ranking Stability_ ).  Even at just 5% added error (relative to trait SD), top-three retention for rubber concentration dropped immediately to 83.2% (and fell to 61% at 50% error with p=0.766), while DOY318 biomass retained 100% of its top-three plots through 10% error and 88.1% at 50% error (p=0.861).  This difference occurred because the top plots for rubber concentration were tightly clustered (4.19%, 4.16%, and 4.14%), allowing small random errors to easily reshuffle top selections.  Top DOY318 biomass plots were separated by much wider margins (15,280.5 kg/ha, 12,711.6 kg/ha, and 12,324.8 kg/ha). 
+
+Aligned with Hypothesis 4, each trait displayed a practical error threshold beyond which toppick reliability degraded below an 80% retention benchmark. 
+
+- <u>Rubber concentraton:i</u> Top-three selection reliability fell below 80% between 10% added error (80.5%) and 20% (72.3%) added error, indicating a tight tolerance for lab/extraction measurement noise when top plots have similar rubber percentages. 
+
+- <u>DOY318 biomass:</u> Top-three selection remained highly reliable (≥ 97.3% retention, 
+
+- p≥0.932) up through 30% added error, only showing noticeable degradation between 30% and 50% added error (88.1% retention). 
+
+## **Discussion and Limitations** 
+
+In previous drafts, DOY210 and DOY318 biomass in grams were mentioned to ensure proper unit conversion in calculations.  Upon examining the data, it was discovered that the DOY210 and DOY318 biomass in grams was the sample/per-plant dry weight, and DOY210/DOY318 biomass in kilograms was the scaled-up field/hectare yield based on plant spacing and density. For simplicity, this analysis only used DOY318 biomass in kilograms. 
+
+This small dataset contained only 12 plots without genotype/accession identifiers, therefore results reflect phenotypic plot and nitrogen-treatment responses rather than genetic heritability across breeding lines.  These results demonstrate that single-trait selection on biomass alone is counterproductive due to dilution at high nitrogen rates.  Because minor measurement errors can substantially shift the rankings of closely performing plots, single-trait selection for rubber concentration demands a low measurement error threshold before reliability degrades. 
+
+**Table 1- Initial sommr output** 
+
+|**Trait**|**Intercept**<br>**(NR_0**<br>**Mean)**|**NR_1 (50**<br>**N)**|**NR_2 (100**<br>**N)**|**NR_3**<br>**(150 N)**|**Rep**<br>**Variance**<br>**(σRep2)**|**Error**<br>**Variance**<br>**(σe2)**|
+|---|---|---|---|---|---|---|
+|Rubber<br>Concentration<br>(Pcnt_Rubber,%)|3.68%|+0.16<br>(3.84%)|+0.58<br>(4.26%)|-1.37<br>(2.31%)|-0(1e-6)|0.959|
+|DOY318 Biomass<br>(BM_kg_318,<br>kg/ha)|7,227<br>kg/ha|+3,960<br>(11,187)<br>kg/ha|+2,193<br>(9,420)<br>kg/ha|+2,761<br>(9,988)<br>kg/ha|625,676|7,296,417|
+|Rubber Yield<br>(Rubber_Yield,<br>kg/ha)|265.14<br>kg/ha|+156.57<br>(421.71)<br>kg/ha|+157.05<br>(422.19)<br>kg/ha|-40.2<br>(224.9)<br>kg/ha|-0(1e-6)|21,930|
+
+
+
+**Table 2- Descriptive Statistics and Two-Way ANOVA Summary (n=12 plots)** 
+
+|**Trait**<br>i|**Overall**<br>**Mean +/- SD**|**Treatment F**<br>**(p-value)**|**Rep/Block F**<br>**(p-value)**|**Residual**<br>**Error(MSE)**|
+|---|---|---|---|---|
+|Rubber Concentration<br>(Pcnt_Rubber,%)|3.52 +/- 1.13|2.04 (0.21)|0.65 (0.555)|1.051|
+|DOY318 Biomass<br>(BM_kg_318,kg/ha)|9,456 +/-<br>2,831|1.13 (0.409)|1.34 (0.33)|7,296,417|
+|Rubber Yield<br>(Rubber_Yield,kg/ha)|333.49 +/-<br>157.33|1.33 (0.35)|0.63 (0.565)|24,176|
+
+
+
+|**Table 3- Treatm**|**ent Means and Sin**|**gle-Trait Ra**|**nkings**||||
+|---|---|---|---|---|---|---|
+|**Treatment (N**<br>**Rate)**|**Rubber**<br>**Concentration**<br>**(%)**|**Rank**<br>**(Rubber**<br>**%)**|**DOY318**<br>**Biomass**<br>**(kg/ha)**|**Rank**<br>**(Biomass**<br>**)**|**Rubber**<br>**Yield**<br>**(kg/ha)**|**Rank**<br>**(Rubber**<br>**Yield)**|
+|NR_0 (0 N)|3.68|3|7,227.40|4|265.14|3|
+|NR_1 (50 N)|3.84|2|11,187.70|1|421.71|2|
+|NR_2 (100 N)|4.26|1|9,420.60|3|422.19|1|
+|NR_3 (150 N)|2.31|4|9,987.90|2|224.9|4|
+
+
+
+|**Table 4- Plot      i i**<br>**Measureme**|**Level Ranking Stabili   i i**<br>**nt Error(1,000 runs)**|**ty and Top-3 Selecti i**|**ion Retention Under**|**i i  Added**|
+|---|---|---|---|---|
+|**Added**<br>**Error (% of**<br>**Trait SD)**|**Rubber**<br>**Concentration**<br>**Rank Correlation**<br>**(p)**|**Rubber**<br>**Concentration**<br>**Top-3 Retention**<br>**(%)**|**DOY318**<br>**Biomass Rank**<br>**Correlation (p)**|**DOY318**<br>**Biomass Top-3**<br>**Retention (%)**|
+|5%|0.984|83.2%|0.994|100%|
+|10%|0.969|80.5%|0.984|100%|
+|20%|0.914|72.3%|0.963|99.8%|
+|30%|0.852|68%|0.932|97.3%|
+|50%|0.766|61%|0.861|88.1%|
+
+
+
+|**Table 5- Secondary ANOVA**||||||
+|---|---|---|---|---|---|
+|**Trait/Source of Variation**<br>i|**df**|**SS**|**MS**|**F-value**|**p-value**|
+|Rubber Concentration (%)||||||
+|Treatment (Nitrogen Rate)|3|6.425|2.142|2.037|0.21|
+|Rep(Block)|2|1.37|0.685|0.651|0.555|
+|Residual (Error)|6|6.307|1.051|||
+|Corrected Total|11|14.102||||
+|DOY318 Biomass (kg/ha)||||||
+|Treatment (Nitrogen Rate)|3|24,748,834|8,249,611|1.131|0.409|
+|Rep(Block)|2|19,598,196|9,799,098|1.343|0.33|
+|Residual (Error)|6|43,778,500|7,296,417|||
+|Corrected Total|11|88,125,530||||
+|Rubber Yield (kg/ha)||||||
+|Treatment (Nitrogen Rate)|3|96,341|32,114|1.328|0.35|
+|Rep(Block)|2|30,458|15,229|0.63|0.565|
+|Residual (Error)|6|145,055|24,176|||
+|Corrected Total|11|271,854||||
